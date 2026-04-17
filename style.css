@@ -1,0 +1,152 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    }
+    
+    body{
+    background:linear-gradient(to right,#dbeafe,#eff6ff);
+    padding:30px;
+    color:#222;
+    }
+    
+    .navbar{
+    text-align:center;
+    margin-bottom:20px;
+    }
+    
+    .navbar a{
+    margin:10px;
+    text-decoration:none;
+    color:white;
+    background:#2563eb;
+    padding:10px 15px;
+    border-radius:8px;
+    display:inline-block;
+    }
+    
+    .navbar a:hover{
+    background:#1d4ed8;
+    }
+    
+    .box{
+    background:white;
+    max-width:900px;
+    margin:20px auto;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    border:1px solid #ddd;
+    }
+    
+    h1{
+    font-size:40px;
+    text-align:center;
+    margin-bottom:10px;
+    }
+    
+    h2{
+    font-size:28px;
+    color:#0f766e;
+    margin-bottom:15px;
+    border-bottom:2px solid #ddd;
+    padding-bottom:8px;
+    }
+    
+    .tagline{
+    text-align:center;
+    font-size:18px;
+    color:gray;
+    }
+    
+    p{
+    font-size:18px;
+    line-height:1.8;
+    margin-top:10px;
+    }
+    
+    img{
+    display:block;
+    margin:15px auto;
+    border-radius:50%;
+    border:4px solid #2563eb;
+    object-fit:cover;
+    }
+    
+    blockquote{
+    margin-top:15px;
+    padding:15px;
+    background:#f8fafc;
+    border-left:5px solid #2563eb;
+    font-style:italic;
+    border-radius:8px;
+    }
+    
+    ul,ol{
+    padding-left:25px;
+    margin-top:10px;
+    }
+    
+    li{
+    font-size:18px;
+    margin:8px 0;
+    }
+    
+    table{
+    width:80%;
+    margin:auto;
+    margin-top:15px;
+    border-collapse:collapse;
+    }
+    
+    th{
+    background:#2563eb;
+    color:white;
+    }
+    
+    th,td{
+    border:1px solid #ccc;
+    padding:12px;
+    text-align:center;
+    }
+    
+    tr:nth-child(even){
+    background:#f1f5f9;
+    }
+    
+    tr:hover{
+    background:#dbeafe;
+    }
+    
+    .bar{
+    width:100%;
+    background:#ddd;
+    border-radius:20px;
+    margin-bottom:10px;
+    }
+    
+    .bar div{
+    height:10px;
+    border-radius:20px;
+    }
+    
+    .html{
+    width:90%;
+    background:green;
+    }
+    
+    .css{
+    width:85%;
+    background:blue;
+    }
+    
+    .js{
+    width:60%;
+    background:orange;
+    }
+    
+    .footer{
+    text-align:center;
+    font-size:16px;
+    color:gray;
+    }
